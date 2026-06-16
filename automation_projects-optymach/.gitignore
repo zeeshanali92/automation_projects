@@ -1,0 +1,16 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+.env
+/storage/
+allure-results/
+allure-report/
+test_results.csv
+test-results.json
+.geck/
+
+

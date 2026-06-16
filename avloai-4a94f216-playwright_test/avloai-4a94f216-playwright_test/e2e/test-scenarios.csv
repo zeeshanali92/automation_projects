@@ -1,0 +1,91 @@
+Module,Test ID,Scenario,Flow Type,Description
+Landing Page,NAV-01,Clicking Navbar Logo redirects to Homepage,Positive,Verify that clicking the application logo returns the user to the home page URL.
+Landing Page,NAV-02,Clicking Navbar "Sign In" opens SignInModal,Positive,Verify that the Sign In button triggers the appearance of the login modal with "Welcome back!" header.
+Landing Page,NAV-03,Clicking Navbar "Get Started" opens SignUpModal,Positive,Verify that the Get Started button triggers the appearance of the sign up modal with "Almost there!" header.
+Landing Page,FTR-01,Pricing link redirect,Positive,Verify that the Pricing link in the footer navigates to the /pricing page.
+Landing Page,FTR-02,FAQ link redirect,Positive,Verify that the FAQ link in the footer navigates to the /faq page.
+Landing Page,FTR-03,Privacy link redirect,Positive,Verify that the Privacy link in the footer navigates to the /privacy page.
+Landing Page,FTR-04,Terms link redirect,Positive,Verify that the Terms link in the footer navigates to the /terms page.
+Landing Page,FTR-05,Footer Support link mailto,Positive,Verify that the Support link in the footer has the correct mailto:support@avlo.ai attribute.
+Landing Page,FTR-06,Footer Cookie Preferences button,UI,Verify that the Cookie Preferences button is present in the footer.
+Landing Page,DISC-01,Story Discovery carousel renders cards,UI,Verify that the animate-carousel-scroll container is visible and contains story cards.
+Landing Page,DISC-03,Guest Clicking Story Card triggers SignUpModal,Edge Case,Verify that a guest user clicking a story card is prompted to sign up.
+Landing Page,LIB-01,Category Filtering (StoryWall) works,Functional,Verify that clicking category chips (e.g. Adventure) updates the active state and filters the library.
+Landing Page,LIB-02,StoryWall shows limited number of stories,UI,Verify that the library grid displays a reasonable number of story cards (up to 16).
+Login Flow,SI-M01,Successful sign in via Homepage Modal,Positive,Verify successful authentication and redirect to dashboard with valid credentials.
+Login Flow,SI-M02,Prevent sign in with incorrect password,Negative,Verify that incorrect credentials show an error toast and prevent access to the dashboard.
+Login Flow,SI-M03,Prevent sign in with invalid email format,Negative,Verify that malformed email addresses are blocked by HTML5 form validation.
+Login Flow,SI-M04,Seamless switching between Login and Registration Modals,Edge Case,Verify the hot-swap functionality between sign-in and sign-up modal views.
+Signup Flow,SU-M01,Successful sign up via Homepage Modal,Positive,Verify successful account creation and redirect to the child creation wizard.
+Signup Flow,SU-M02,Prevent sign up with too short password,Negative,Verify that passwords shorter than 6 characters are blocked by form validation.
+Signup Flow,SU-M03,Prevent multi-submission via double-click in modal,Edge Case,Verify that rapid double-clicking of the create account button does not break the flow.
+Forgot Password Flow,FP-M01,Successfully request a password reset link,Positive,Verify that submitting a valid email sends a reset link and shows the check email success UI.
+Forgot Password Flow,FP-M02,Prevent submission with invalid email format,Negative,Verify that invalid email formats are blocked from requesting reset links.
+Forgot Password Flow,FP-M03,Prevent submission with empty email field,Negative,Verify that empty email fields are blocked by the required attribute.
+Forgot Password Flow,FP-M04,"Send to a different email" reset mechanism,Edge Case,Verify the ability to reset the form and enter a different email after a successful request.
+Forgot Password Flow,FP-M05,Return to Sign In navigation,Edge Case,Verify the back link from the forgot password page returns to the sign in page.
+Forgot Password Flow,FP-M06,Full E2E Email Extraction & Password Reset via Yopmail,Positive,Mega E2E flow: Request reset -> Extract link from Yopmail -> Set new password -> Login.
+Create Child Profile Flow,CC-P01,Successful child profile creation,Positive,Verify full wizard completion with all options selected including avatar generation.
+Create Child Profile Flow,CC-N01,Prevent child profile creation with missing required fields,Negative,Verify that the Next button is disabled until all required basic info is filled.
+Create Child Profile Flow,CC-E01,Child profile creation skipping optional steps,Edge Case,Verify minimal profile creation by skipping personality, favorites, hobbies, and avatar steps.
+Create Child Profile Flow,CC-N02,Cannot create profile without parental consent,Negative,Verify that missing parental consent shows a toast error and blocks final creation.
+Create Child Profile Flow,CC-P02,Child profile creation with custom keyboard inputs for tags,Positive,Verify the ability to add custom personality and hobby tags via keyboard input.
+Create Child Profile Flow,CC-E02,Profile creation with Other gender and all Favorites tabs,Edge Case,Verify wizard compatibility with "Other" gender and multiple tag selections across all tabs.
+Create Child Profile Flow,CC-E03,Back button preserves previously entered data,Edge Case,Verify that navigating back through wizard steps preserves previously filled data and selections.
+Create Child Profile Flow,CC-N03,Prevent child profile creation with invalid age,Negative,Verify that age validation (1-8 years) blocks creation for out-of-range dates.
+Create Child Profile Flow,CC-P03,Child profile creation with multiple story languages,Positive,Verify the multi-language selection feature in the child profile wizard.
+Create Child Profile Flow,CC-P04,Edit existing child profile,Positive,Verify the end-to-end flow of selecting an existing profile and updating its attributes.
+Create Child Profile Flow,CC-E04,Abandon child creation via Back to Children button,Edge Case,Verify that the "Back to Children" button cancels the process and returns to the dashboard.
+Create Story Flow,CS-M01,Create default Adventure story with typed prompt,Positive,Verify story generation with a manual text prompt and redirect to storybook viewer.
+Create Story Flow,CS-M02,Create Bedtime story using Surprise Me,Positive,Verify the "Surprise Me" AI prompt generator and subsequent story creation flow.
+Create Story Flow,CS-M03,Create Learning story using an existing Child Profile,Positive,Verify story creation associated with a specific child profile for personalization.
+Create Story Flow,CS-M04,Prevent submission without a prompt,Negative,Verify that the "Create Story" button is disabled if the prompt textarea is empty.
+Create Story Flow,CS-M05,Prevent unauthenticated access,Negative,Verify that unauthorized users are redirected away from the create story route.
+Create Story Flow,CS-M06,Language Variation,Edge Case,Verify story generation hand-off when selecting Spanish language.
+Create Story Flow,CS-M07,Language Variation - Hindi,Edge Case,Verify story generation hand-off when selecting Hindi language.
+Global Search,GS-U01,Search input visibility,UI,Verify that the search overlay opens and displays the search textbox correctly.
+Global Search,GS-U02,Trending & Recent visible on focus,UI,Verify that focusing the search input reveals the Trending categories and Recent searches.
+Global Search,GS-L01,Search by title,Positive,Verify that typing a query (e.g. Whiskers) returns matching story results after debounce.
+Global Search,GS-L02,Minimum query length,Logic,Verify that queries shorter than 2 characters do not trigger an active search.
+Global Search,GS-F01,Age-based filtering for child,Filtering,Verify that search results are filtered based on the selected child profile's age.
+Global Search,GS-N01,Navigate to story page,Navigation,Verify that clicking a search result navigates the user to the respective catalog page.
+Global Search,GS-N02,Enter key triggers See All,Navigation,Verify that pressing Enter in the search input redirects the user to the "See All" results page.
+Global Search,GS-N03,Clear search via X button,Navigation,Verify that the clear button resets the search input value.
+Global Search,GS-E01,Empty state for dummy query,Negative,Verify the "No stories found" message when searching for non-existent content.
+Global Search,GS-E02,Escape key closes dropdown,UI,Verify that the Escape key closes the search overlay/dropdown.
+Language Filter,LF-F01,Access Non-English Stories,Functional,Verify navigation to the languages browse page and default visibility of story cards.
+Language Filter,LF-F02,"All" Filter Selection,Functional,Verify that the "All" filter pill resets specific language selections.
+Language Filter,LF-F03,Specific Language Filtering,Functional,Verify that selecting a specific language pill (e.g. Hinglish) correctly filters the grid.
+Language Filter,LF-F04,Language Pillar Dynamic Generation,Functional,Verify that dynamic language pillars are clickable and trigger content updates.
+Language Filter,LF-F05,Multi-Language Search,Functional,Verify the ability to search for stories using non-English titles (e.g. Sitaaron).
+Language Filter,LF-F06,"See All" Language Filter,Functional,Verify the "See All" view for language-specific categories.
+Language Filter,LF-CH01,Age-Based Language Filtering,Child,Verify that selecting a child profile on the languages page filters stories by age.
+Language Filter,LF-CH02,Switch Child on Languages Page,UI,Verify the UI active state when switching between child profiles.
+Language Filter,LF-CH03,Filter Persistence check,Child,Verify that switching between "All" and specific child profiles works correctly.
+Language Filter,LF-U01,Language Pills Rendering,UI,Verify that common language pills (e.g. Hinglish, Español) are rendered correctly.
+Language Filter,LF-U02,Active State Visualization,UI,Verify the visual feedback (primary color) for the currently selected language filter.
+Language Filter,LF-U03,Empty State (Language),UI,Verify the empty state message when no stories match the selected language.
+Language Filter,LF-U04,Horizontal Scroll (Pills),UI,Verify that the language pill container supports horizontal scrolling for many entries.
+Language Filter,LF-E01,Code-Mixed Language Filtering,Edge,Verify filtering functionality for code-mixed languages like Hinglish.
+Language Filter,LF-CR01,Top Languages Display in Creation Flow,Functional,Verify the visibility of top language choices during the story creation process.
+Language Filter,LF-CR02,Expand/Collapse Languages in Creation Flow,UI,Verify that the full language grid can be expanded in the creation wizard.
+Language Filter,LF-CR03,Search in Combobox (Creation Flow),Functional,Verify search and selection of languages via the combobox in the creation wizard.
+Settings Section,UP-01,Profile Visibility,Positive,Verify that the profile settings page correctly displays the user's email and name.
+Settings Section,UP-02,Name Update (UI & Persistence),Positive,Verify that updating the full name persists across page refreshes and shows a success toast.
+Settings Section,UP-03,Name Update (Loading State),UI,Verify the "Saving..." loading state and button disabling during name update.
+Settings Section,CM-01,Children List UI,UI,Verify the visibility of the "My Children" management section and Add Child link.
+Settings Section,CM-02,Empty State UI,UI,Verify the empty state message when no children are associated with the account.
+Settings Section,CM-03,Add Child Navigation,Navigation,Verify that the Add Child link navigates to the child creation wizard.
+Settings Section,CM-04,Edit Child Navigation,Navigation,Verify that the Edit link on a child card navigates to the edit wizard.
+Settings Section,PP-01,Auto-play Toggle UI,UI,Verify the functionality and UI state of the Auto-play next story toggle.
+Settings Section,VP-01,Scene Transitions UI,UI,Verify the functionality and UI state of the Scene Transitions toggle.
+Settings Section,VP-02,Key Moments UI,UI,Verify the functionality and UI state of the Key Moment Videos toggle.
+Settings Section,VP-03,Reset Defaults UI,UI,Verify the "Reset to Defaults" button and subsequent success notification.
+Settings Section,GDPR-01,Cookie Banner,UI,Verify that the "Manage Cookie Preferences" button opens the consent dialog.
+Settings Section,GDPR-02,Download Data UI,UI,Verify the "Download Data" button and the preparation toast notification.
+Settings Section,AA-02,Account Deletion Dialog (New Account),UI,Verify the presence of the account deletion warning dialog and confirmation button.
+Settings Section,AA-03,Deletion Cancellation,UI,Verify that cancelling account deletion closes the dialog and preserves the account.
+Settings Section,AA-01,Sign Out UI,Navigation,Verify that the Sign Out button successfully terminates the session and redirects the user.
+Settings Section,DEV-01,Unauthorized Access,Negative,Verify that non-admin users are redirected away from developer settings.
+Settings Section,DEV-02,Admin UI Layout,UI,Verify the availability of developer-specific tabs (Overview, Library, etc.) for admin users.
+Settings Section,DEV-03,Tab Switching,UI,Verify navigation between different tabs in the developer dashboard.

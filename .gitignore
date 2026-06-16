@@ -1,0 +1,31 @@
+# Node dependencies
+**/node_modules/
+
+# Test results and reports
+**/test-results/
+**/playwright-report/
+**/allure-results/
+**/allure-report/
+
+# Environment files
+**/.env
+**/.env.local
+
+# Ignore everything in the avloai subproject
+avloai-4a94f216-playwright_test/avloai-4a94f216-playwright_test/**/*
+
+# But explicitly keep e2e, docs, and configs for avloai
+!avloai-4a94f216-playwright_test/avloai-4a94f216-playwright_test/e2e/
+!avloai-4a94f216-playwright_test/avloai-4a94f216-playwright_test/e2e/**
+!avloai-4a94f216-playwright_test/avloai-4a94f216-playwright_test/docs/
+!avloai-4a94f216-playwright_test/avloai-4a94f216-playwright_test/docs/**
+!avloai-4a94f216-playwright_test/avloai-4a94f216-playwright_test/ai-system/
+!avloai-4a94f216-playwright_test/avloai-4a94f216-playwright_test/ai-system/**
+!avloai-4a94f216-playwright_test/avloai-4a94f216-playwright_test/playwright.config.ts
+!avloai-4a94f216-playwright_test/avloai-4a94f216-playwright_test/package.json
+!avloai-4a94f216-playwright_test/avloai-4a94f216-playwright_test/playwright_approach.md
+!avloai-4a94f216-playwright_test/avloai-4a94f216-playwright_test/tsconfig.json
+!avloai-4a94f216-playwright_test/avloai-4a94f216-playwright_test/tsconfig.app.json
+!avloai-4a94f216-playwright_test/avloai-4a94f216-playwright_test/tsconfig.node.json
+!avloai-4a94f216-playwright_test/avloai-4a94f216-playwright_test/.env.example
+!avloai-4a94f216-playwright_test/avloai-4a94f216-playwright_test/userExperience.md

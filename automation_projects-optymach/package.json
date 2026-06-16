@@ -1,0 +1,26 @@
+{
+  "name": "basic_project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test tests/registration/login.spec.ts --workers=1",
+    "posttest": "node generate_csv.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@faker-js/faker": "^9.8.0",
+    "@playwright/test": "^1.54.1",
+    "@types/node": "^22.15.17",
+    "allure-playwright": "^3.3.3"
+  },
+  "dependencies": {
+    "axios": "^1.9.0",
+    "dotenv": "^16.5.0",
+    "exceljs": "^4.4.0",
+    "faker": "^5.5.3"
+  }
+}
