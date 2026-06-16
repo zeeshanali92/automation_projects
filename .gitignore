@@ -19,8 +19,6 @@ avloai-4a94f216-playwright_test/avloai-4a94f216-playwright_test/**/*
 !avloai-4a94f216-playwright_test/avloai-4a94f216-playwright_test/e2e/**
 !avloai-4a94f216-playwright_test/avloai-4a94f216-playwright_test/docs/
 !avloai-4a94f216-playwright_test/avloai-4a94f216-playwright_test/docs/**
-!avloai-4a94f216-playwright_test/avloai-4a94f216-playwright_test/ai-system/
-!avloai-4a94f216-playwright_test/avloai-4a94f216-playwright_test/ai-system/**
 !avloai-4a94f216-playwright_test/avloai-4a94f216-playwright_test/playwright.config.ts
 !avloai-4a94f216-playwright_test/avloai-4a94f216-playwright_test/package.json
 !avloai-4a94f216-playwright_test/avloai-4a94f216-playwright_test/playwright_approach.md
